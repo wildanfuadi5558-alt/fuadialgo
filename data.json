@@ -1,0 +1,191 @@
+[
+    {
+        "nim": "201011400001",
+        "nama": "Albar Kamil",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.56
+    },
+    {
+        "nim": "201011400002",
+        "nama": "Aditya Rukmana",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.45
+    },
+    {
+        "nim": "201011400003",
+        "nama": "Balkis",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.74
+    },
+    {
+        "nim": "201011400004",
+        "nama": "Chika Ramadhani",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.42
+    },
+    {
+        "nim": "201011400005",
+        "nama": "Dhatuck Widjaksono",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.91
+    },
+    {
+        "nim": "201011400006",
+        "nama": "Erlangga Saputra",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.65
+    },
+    {
+        "nim": "201011400007",
+        "nama": "Eva Hastuti",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.86
+    },
+    {
+        "nim": "201011400008",
+        "nama": "Fasya Qudsyi",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.62
+    },
+    {
+        "nim": "201011400009",
+        "nama": "Gina Nureviana",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.88
+    },
+    {
+        "nim": "201011400010",
+        "nama": "Gita Nur Kholifah",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.78
+    },
+    {
+        "nim": "201011400011",
+        "nama": "Hudori Santoso",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 2.95
+    },
+    {
+        "nim": "201011400012",
+        "nama": "Ilham Khaerul",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.95
+    },
+    {
+        "nim": "201011400013",
+        "nama": "Jaenudin",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.12
+    },
+    {
+        "nim": "201011400014",
+        "nama": "Jaeni",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.23
+    },
+    {
+        "nim": "201011400015",
+        "nama": "Komara Bramasta",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 2.98
+    },
+    {
+        "nim": "201011400016",
+        "nama": "Latifatul Putri",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.54
+    },
+    {
+        "nim": "201011400017",
+        "nama": "Muhamad Idan",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.95
+    },
+    {
+        "nim": "201011400018",
+        "nama": "Muhamad Bagus Maulana",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.43
+    },
+    {
+        "nim": "201011400019",
+        "nama": "Nurul Lisnawati",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.38
+    },
+    {
+        "nim": "201011400020",
+        "nama": "Najib Assidqi",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.75
+    },
+    {
+        "nim": "201011400021",
+        "nama": "Okta",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 2.87
+    },
+    {
+        "nim": "201011400022",
+        "nama": "Panji Hidayat",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.11
+    },
+    {
+        "nim": "201011400023",
+        "nama": "Rizqi Saputra",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.81
+    },
+    {
+        "nim": "201011400024",
+        "nama": "Rafli Pratama",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.44
+    },
+    {
+        "nim": "201011400025",
+        "nama": "Rasya Al kahfi",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.49
+    },
+    {
+        "nim": "201011400026",
+        "nama": "Syifa Adelia Putri",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.87
+    },
+    {
+        "nim": "201011400027",
+        "nama": "Syifa Salsabila",
+        "kelas": "03TPLP020",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.92
+    }
+]

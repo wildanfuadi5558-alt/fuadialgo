@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:5000/ -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manajemen Data Mahasiswa</title>
+  <link href="./Manajemen Data Mahasiswa_files/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container py-4">
+
+      <h1 class="mb-4">📘 Manajemen Data Mahasiswa</h1>
+      
+
+  
+
+
+      <div class="d-flex justify-content-between mb-3">
+        <div>
+          <a href="http://127.0.0.1:5000/add" class="btn btn-primary">+ Tambah Mahasiswa</a>
+        </div>
+        <div>
+          <form method="POST" action="http://127.0.0.1:5000/search" class="d-flex g-2">
+            <input name="key" class="form-control me-2" placeholder="Cari NIM atau Nama...">
+            <select name="search_method" class="form-select me-2" style="width:180px">
+              <option value="linear">Linear</option>
+              <option value="binary">Binary (harus urut)</option>
+              <option value="sequential">Sequential (rekursif)</option>
+            </select>
+            <button class="btn btn-dark">Cari</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <form method="POST" action="http://127.0.0.1:5000/sort" class="row g-2 align-items-center">
+            <div class="col-auto">Urutkan berdasarkan:</div>
+            <div class="col-auto">
+              <select name="sort_key" class="form-select">
+                <option value="nim">NIM</option>
+                <option value="nama">Nama</option>
+                <option value="ipk">IPK</option>
+              </select>
+            </div>
+            <div class="col-auto">
+              <select name="sort_method" class="form-select">
+                <option value="merge">Merge (O(n log n))</option>
+                <option value="insertion">Insertion (O(n^2))</option>
+                <option value="bubble">Bubble (O(n^2))</option>
+                <option value="selection">Selection (O(n^2))</option>
+              </select>
+            </div>
+            <div class="col-auto">
+              <button class="btn btn-secondary">Urutkan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table table-bordered table-striped bg-white">
+          <thead class="table-dark">
+            <tr><th>NIM</th><th>Nama</th><th>Kelas</th><th>Jurusan</th><th>IPK</th><th>Aksi</th></tr>
+          </thead>
+          <tbody>
+          
+            <tr>
+              <td>201011400001</td>
+              <td>Albar Kamil</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.56</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400001" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400001" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Albar Kamil?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400002</td>
+              <td>Aditya Rukmana</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.45</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400002" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400002" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Aditya Rukmana?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400003</td>
+              <td>Balkis</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.74</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400003" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400003" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Balkis?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400004</td>
+              <td>Chika Ramadhani</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.42</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400004" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400004" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Chika Ramadhani?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400005</td>
+              <td>Dhatuck Widjaksono</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.91</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400005" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400005" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Dhatuck Widjaksono?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400006</td>
+              <td>Erlangga Saputra</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.65</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400006" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400006" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Erlangga Saputra?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400007</td>
+              <td>Eva Hastuti</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.86</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400007" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400007" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Eva Hastuti?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400008</td>
+              <td>Fasya Qudsyi</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.62</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400008" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400008" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Fasya Qudsyi?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400009</td>
+              <td>Gina Nureviana</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.88</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400009" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400009" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Gina Nureviana?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400010</td>
+              <td>Gita Nur Kholifah</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.78</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400010" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400010" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Gita Nur Kholifah?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400011</td>
+              <td>Hudori Santoso</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>2.95</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400011" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400011" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Hudori Santoso?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400012</td>
+              <td>Ilham Khaerul</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.95</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400012" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400012" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Ilham Khaerul?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400013</td>
+              <td>Jaenudin</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.12</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400013" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400013" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Jaenudin?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400014</td>
+              <td>Jaeni</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.23</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400014" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400014" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Jaeni?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400015</td>
+              <td>Komara Bramasta</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>2.98</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400015" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400015" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Komara Bramasta?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400016</td>
+              <td>Latifatul Putri</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.54</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400016" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400016" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Latifatul Putri?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400017</td>
+              <td>Muhamad Idan</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.95</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400017" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400017" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Muhamad Idan?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400018</td>
+              <td>Muhamad Bagus Maulana</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.43</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400018" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400018" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Muhamad Bagus Maulana?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400019</td>
+              <td>Nurul Lisnawati</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.38</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400019" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400019" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Nurul Lisnawati?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400020</td>
+              <td>Najib Assidqi</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.75</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400020" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400020" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Najib Assidqi?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400021</td>
+              <td>Okta</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>2.87</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400021" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400021" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Okta?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400022</td>
+              <td>Panji Hidayat</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.11</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400022" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400022" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Panji Hidayat?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400023</td>
+              <td>Rizqi Saputra</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.81</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400023" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400023" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Rizqi Saputra?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400024</td>
+              <td>Rafli Pratama</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.44</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400024" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400024" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Rafli Pratama?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400025</td>
+              <td>Rasya Al kahfi</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.49</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400025" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400025" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Rasya Al kahfi?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400026</td>
+              <td>Syifa Adelia Putri</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.87</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400026" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400026" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Syifa Adelia Putri?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+            <tr>
+              <td>201011400027</td>
+              <td>Syifa Salsabila</td>
+              <td>03TPLP020</td>
+              <td>Teknik Informatika</td>
+              <td>3.92</td>
+              <td>
+                <a href="http://127.0.0.1:5000/edit/201011400027" class="btn btn-warning btn-sm">Edit</a>
+                <a href="http://127.0.0.1:5000/delete/201011400027" class="btn btn-danger btn-sm" onclick="return confirm(&#39;Hapus data Syifa Salsabila?&#39;)">Hapus</a>
+              </td>
+            </tr>
+          
+          </tbody>
+        </table>
+      </div>
+    
+</div>
+
+</body></html>
